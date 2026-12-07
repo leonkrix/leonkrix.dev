@@ -32,7 +32,7 @@ export const experienceSchema = z
     relatedProject: z.string().min(1).optional(),
   })
   .refine((entry) => entry.end === undefined || entry.end >= entry.start, {
-    message: 'end must not be before start',
+    error: 'end must not be before start',
     path: ['end'],
   });
 
