@@ -27,7 +27,7 @@ const code = z.discriminatedUnion('status', [
   z.object({
     status: z.literal('public'),
     url: z.url().refine((url) => url.startsWith('https://github.com/'), {
-      message: 'must be a https://github.com/ URL',
+      error: 'must be a https://github.com/ URL',
     }),
   }),
   z.object({ status: z.literal('planned') }),
@@ -61,7 +61,7 @@ export const projectSchema = z
     highlights: z
       .array(
         z.string().min(1).refine(hasOnlyInternalLinks, {
-          message: 'only links to this site are allowed, written as [text](/path/)',
+          error: 'only links to this site are allowed, written as [text](/path/)',
         }),
       )
       .min(1)
@@ -78,7 +78,7 @@ export const projectSchema = z
     npm: z
       .url()
       .refine((url) => url.startsWith('https://www.npmjs.com/package/'), {
-        message: 'must be a https://www.npmjs.com/package/ URL',
+        error: 'must be a https://www.npmjs.com/package/ URL',
       })
       .optional(),
     /** Optional animated picture on the card */
@@ -87,7 +87,7 @@ export const projectSchema = z
     note: z.string().min(1).optional(),
   })
   .refine((project) => project.end === undefined || project.end >= project.start, {
-    message: 'end must not be before start',
+    error: 'end must not be before start',
     path: ['end'],
   });
 
