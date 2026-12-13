@@ -2,13 +2,13 @@ import ContactEmail from '@/components/legal/whymail/ContactEmail.astro';
 import PublisherAddress from '@/components/legal/whymail/PublisherAddress.astro';
 import PublisherName from '@/components/legal/whymail/PublisherName.astro';
 
-{/* Made by scripts/whymail-policy.ts from privacy-policy.upstream.md (sha256 885bd96d97f798f1c6203f8ad22f04143b92a20c5908009fd675888f8e42b1dc). Do not edit by hand: change the text in the repository of the app, then run `pnpm whymail-policy sync <file>`. */}
+{/* Made by scripts/whymail-policy.ts from privacy-policy.upstream.md (sha256 80cc644bec1bdc15afc74bfce1e39c482366f63fef61698227ad2683edd92ba6). Do not edit by hand: change the text in the repository of the app, then run `pnpm whymail-policy sync <file>`. */}
 
 <section lang="en" id="en" aria-labelledby="whymail-en">
 
 <h2 id="whymail-en">Privacy policy of WhyMail</h2>
 
-Last updated: 11 December 2026
+Last updated: 13 December 2026
 
 ### 1. Who is responsible
 
@@ -128,17 +128,20 @@ requested domain and a place at city or region level. These are statements of Go
   when it is available. The log lists events (time to the minute, kind, count or error class; from Android 11 also when
   and why a process of the app ended earlier and how important it was to Android then, as Android's codes without its
   texts; for changes the mail server refused several times, their kind, such as "read" or "deleted", and the server's
-  short code without its text) and stays on your device after sending. It is at most 64 KB; when it is full, the oldest
-  entries drop out. You can remove the attachment before you send. Crash reports never include this log.
+  short code without its text; for a Mail the server refused for good, the kind of error and the server's reply code,
+  without its text and without any address) and stays on your device after sending. It is at most 64 KB; when it is
+  full, the oldest entries drop out. You can remove the attachment before you send. Crash reports never include this
+  log.
 - A report about a Bubble adds technical facts such as the parser version, whether it found a quote or signature, and
   the sizes of the text parts. WhyMail attaches the **structure of the Mail** by default: a text file with these facts
-  and the shape of the Mail and its Bubble. In it, every letter is replaced by "a" or "A" (capitals stay visible),
-  every digit by "9" and other characters such as emoji by "*". Only a fixed list of common words by which the app
-  recognizes quotes, closings and signatures (such as "wrote", "From" or "regards") and technical names of the
-  formatting stay readable. Plain punctuation, spaces and the length of words and lines stay, so one can see where a
-  link or an address stands, but not what it says. If the Mail is a reply, one letter per line says whether the line
-  is new or also in the Mail that was answered; that Mail itself is not included. The subject, sender and headers stay
-  out. You can tap the attachment to preview it and remove it before sending.
+  and the shape of the Mail and its Bubble. In it, every letter is replaced by "a" or "A" (capitals stay visible), every
+  digit by "9" and other characters such as emoji by "*". Only a fixed list of common words by which the app recognizes
+  quotes, closings, signatures and the head and footer of newsletters (such as "wrote", "From", "regards" or
+  "unsubscribe") and technical names of the formatting stay readable. Plain punctuation, spaces and the length of words
+  and lines stay, so one can see where a link or an address stands, but not what it says. If the Mail is a reply, one
+  letter per line says whether the line is new or also in the Mail that was answered; that Mail itself is not included.
+  The subject, sender and headers stay out; only whether the Mail has a header to unsubscribe from a newsletter is in
+  it. You can tap the attachment to preview it and remove it before sending.
 - WhyMail does not detect screenshots. You can choose images for a bug report with the system photo picker.
   A screenshot can show Mails. The picker gives WhyMail access only to the images you choose, with no storage
   permission. WhyMail sends an image as it is, with its file name and the details stored in the file (for photos, for
@@ -204,7 +207,7 @@ If the app changes so that it sends or stores other data, we change this policy 
 
 <h2 id="whymail-de">Datenschutzerklärung WhyMail</h2>
 
-Stand: 11. Dezember 2026
+Stand: 13. Dezember 2026
 
 ### 1. Wer verantwortlich ist
 
@@ -326,19 +329,21 @@ sind Angaben von Google, auf die wir keinen Einfluss haben.
   wenn es vorhanden ist. Das Protokoll listet Ereignisse (Uhrzeit auf die Minute, Art, Anzahl oder Fehlerklasse; ab
   Android 11 auch, wann und warum ein Prozess der App früher beendet wurde und wie wichtig er Android dabei war, als
   Kennungen von Android ohne dessen Texte; bei Änderungen, die der Mail-Server mehrmals abgelehnt hat, deren Art, etwa
-  „gelesen“ oder „gelöscht“, und den Kurzcode des Servers ohne dessen Text) und bleibt nach dem Senden auf deinem Gerät.
-  Es ist höchstens 64 KB groß; ist es voll, fallen die ältesten Einträge weg. Du kannst den Anhang vor dem Senden
-  entfernen. Absturzberichte enthalten es nie.
+  „gelesen“ oder „gelöscht“, und den Kurzcode des Servers ohne dessen Text; bei einer Mail, die der Server endgültig
+  abgelehnt hat, deren Fehlerart und den Antwortcode des Servers ohne dessen Text und ohne Adresse) und bleibt nach dem
+  Senden auf deinem Gerät. Es ist höchstens 64 KB groß; ist es voll, fallen die ältesten Einträge weg. Du kannst den
+  Anhang vor dem Senden entfernen. Absturzberichte enthalten es nie.
 - Ein Bericht zu einer Bubble enthält technische Angaben, etwa die Parser-Version, ob ein Zitat oder eine Signatur
-  erkannt wurde und wie groß die Textteile sind. WhyMail hängt die **Struktur der Mail** automatisch an: eine
-  Textdatei mit diesen Angaben und dem Aufbau der Mail und ihrer Bubble. Darin ist jeder Buchstabe durch „a“ oder „A“
-  ersetzt (Groß- und Kleinschreibung bleibt sichtbar), jede Ziffer durch „9“ und andere Zeichen wie Emojis durch „*“.
-  Lesbar bleiben nur eine feste Liste allgemeiner Wörter, an denen die App Zitate, Grußformeln und Signaturen erkennt
-  (zum Beispiel „schrieb“, „Von“ oder „Grüße“), und technische Bezeichnungen der Formatierung. Satzzeichen,
-  Leerzeichen und die Länge der Wörter und Zeilen bleiben; man erkennt also, wo ein Link oder eine Adresse steht, aber
-  nicht, wie sie lautet. Ist die Mail eine Antwort, sagt ein Buchstabe pro Zeile, ob die Zeile neu ist oder auch in
-  der beantworteten Mail steht; diese Mail selbst ist nicht enthalten. Betreff, Absender und Kopfzeilen bleiben
-  draußen. Du kannst auf den Anhang tippen, um ihn anzusehen, und ihn vor dem Senden entfernen.
+  erkannt wurde und wie groß die Textteile sind. WhyMail hängt die **Struktur der Mail** automatisch an: eine Textdatei
+  mit diesen Angaben und dem Aufbau der Mail und ihrer Bubble. Darin ist jeder Buchstabe durch „a“ oder „A“ ersetzt
+  (Groß- und Kleinschreibung bleibt sichtbar), jede Ziffer durch „9“ und andere Zeichen wie Emojis durch „*“. Lesbar
+  bleiben nur eine feste Liste allgemeiner Wörter, an denen die App Zitate, Grußformeln, Signaturen sowie Kopf und Fuß
+  von Newslettern erkennt (zum Beispiel „schrieb“, „Von“, „Grüße“ oder „abmelden“), und technische Bezeichnungen der
+  Formatierung. Satzzeichen, Leerzeichen und die Länge der Wörter und Zeilen bleiben; man erkennt also, wo ein Link oder
+  eine Adresse steht, aber nicht, wie sie lautet. Ist die Mail eine Antwort, sagt ein Buchstabe pro Zeile, ob die Zeile
+  neu ist oder auch in der beantworteten Mail steht; diese Mail selbst ist nicht enthalten. Betreff, Absender und
+  Kopfzeilen bleiben draußen; nur ob die Mail eine Kopfzeile zum Abmelden von einem Newsletter hat, steht darin. Du
+  kannst auf den Anhang tippen, um ihn anzusehen, und ihn vor dem Senden entfernen.
 - WhyMail erkennt keine Screenshots. Über die Fotoauswahl des Systems kannst du Bilder an einen Fehlerbericht
   anhängen. Ein Screenshot kann Mails zeigen. Die Fotoauswahl gibt der App nur die von dir gewählten Bilder,
   ohne Speicherberechtigung. WhyMail sendet ein Bild unverändert, mit seinem Dateinamen und den Angaben, die in der
