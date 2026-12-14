@@ -1,6 +1,6 @@
 # Datenschutzerklärung WhyMail
 
-Stand: 13. Dezember 2026
+Stand: 14. Dezember 2026
 
 ## 1. Wer verantwortlich ist
 
@@ -126,8 +126,10 @@ sind Angaben von Google, auf die wir keinen Einfluss haben.
   Formatierung. Satzzeichen, Leerzeichen und die Länge der Wörter und Zeilen bleiben; man erkennt also, wo ein Link oder
   eine Adresse steht, aber nicht, wie sie lautet. Ist die Mail eine Antwort, sagt ein Buchstabe pro Zeile, ob die Zeile
   neu ist oder auch in der beantworteten Mail steht; diese Mail selbst ist nicht enthalten. Betreff, Absender und
-  Kopfzeilen bleiben draußen; nur ob die Mail eine Kopfzeile zum Abmelden von einem Newsletter hat, steht darin. Du
-  kannst auf den Anhang tippen, um ihn anzusehen, und ihn vor dem Senden entfernen.
+  Kopfzeilen bleiben draußen; nur einige Ja/Nein-Angaben dazu stehen darin: ob die Mail eine andere beantwortet, ob
+  ihr Betreff wie bei einer Antwort oder Weiterleitung beginnt, ob sie eine Kopfzeile zum Abmelden von einem
+  Newsletter hat und ob ihr Absender eine No-reply-Adresse ist (etwa noreply@). Du kannst auf den Anhang tippen, um
+  ihn anzusehen, und ihn vor dem Senden entfernen.
 - WhyMail erkennt keine Screenshots. Über die Fotoauswahl des Systems kannst du Bilder an einen Fehlerbericht
   anhängen. Ein Screenshot kann Mails zeigen. Die Fotoauswahl gibt der App nur die von dir gewählten Bilder,
   ohne Speicherberechtigung. WhyMail sendet ein Bild unverändert, mit seinem Dateinamen und den Angaben, die in der
@@ -193,7 +195,7 @@ Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum
 
 # Privacy policy of WhyMail
 
-Last updated: 13 December 2026
+Last updated: 14 December 2026
 
 ## 1. Who is responsible
 
@@ -316,8 +318,10 @@ requested domain and a place at city or region level. These are statements of Go
   "unsubscribe") and technical names of the formatting stay readable. Plain punctuation, spaces and the length of words
   and lines stay, so one can see where a link or an address stands, but not what it says. If the Mail is a reply, one
   letter per line says whether the line is new or also in the Mail that was answered; that Mail itself is not included.
-  The subject, sender and headers stay out; only whether the Mail has a header to unsubscribe from a newsletter is in
-  it. You can tap the attachment to preview it and remove it before sending.
+  The subject, sender and headers stay out; only a few yes/no facts about them are in it: whether the Mail answers
+  another one, whether its subject starts like a reply or a forward, whether it has a header to unsubscribe from a
+  newsletter, and whether its sender is a no-reply address (such as noreply@). You can tap the attachment to preview
+  it and remove it before sending.
 - WhyMail does not detect screenshots. You can choose images for a bug report with the system photo picker.
   A screenshot can show Mails. The picker gives WhyMail access only to the images you choose, with no storage
   permission. WhyMail sends an image as it is, with its file name and the details stored in the file (for photos, for
