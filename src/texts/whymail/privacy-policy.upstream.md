@@ -1,6 +1,6 @@
 # Datenschutzerklärung WhyMail
 
-Stand: 14. Dezember 2026
+Stand: 15. Dezember 2026
 
 ## 1. Wer verantwortlich ist
 
@@ -19,7 +19,7 @@ Das ist auch die Adresse für alle Fragen zum Datenschutz.
   Mailanbieters (IMAP und SMTP). Deine Mails, Adressen und dein Passwort gehen **nicht an uns**.
 - Alles, was die App von deinen Mails speichert, liegt **auf deinem Gerät**.
 - **Keine Werbung, keine Nutzungsanalyse, kein Tracking, keine Weitergabe oder Verkauf von Daten.**
-- Berichte über Abstürze und Fehler schickst nur du, nachdem du gesehen hast, was drinsteht.
+- Berichte über Abstürze und Fehler sowie Feedback schickst nur du, nachdem du gesehen hast, was drinsteht.
 - Bilder aus dem Internet lädt die App in einer Mail nur für Absender, bei denen du es erlaubt hast.
 - Die App ist für Personen ab 18 Jahren gedacht.
 
@@ -107,16 +107,17 @@ sind Angaben von Google, auf die wir keinen Einfluss haben.
 - Ein Absturzbericht enthält die Art des Fehlers (Klassennamen), den Stapel der Aufrufe (Namen aus dem Programmcode mit
   Zeilennummer), die App-Version, die Android-Version sowie Hersteller und Modell des Geräts. **Keine Texte aus
   Fehlermeldungen, keine Mails, keine Adressen, keine Zugangsdaten.**
-- Einen Fehlerbericht kannst du in den Chat- und Mail-Listen, in den Einstellungen („Fehler melden“) oder im Menü einer
-  Bubble (einer Mail im Chat, „Anzeigefehler melden“) schreiben. Wie ein Absturzbericht nennt er die App-Version, die
-  Android-Version sowie Hersteller und Modell des Geräts. WhyMail hängt das lokale **Diagnoseprotokoll** an den Entwurf,
-  wenn es vorhanden ist. Das Protokoll listet Ereignisse (Uhrzeit auf die Minute, Art, Anzahl oder Fehlerklasse; ab
-  Android 11 auch, wann und warum ein Prozess der App früher beendet wurde und wie wichtig er Android dabei war, als
-  Kennungen von Android ohne dessen Texte; bei Änderungen, die der Mail-Server mehrmals abgelehnt hat, deren Art, etwa
-  „gelesen“ oder „gelöscht“, und den Kurzcode des Servers ohne dessen Text; bei einer Mail, die der Server endgültig
-  abgelehnt hat, deren Fehlerart und den Antwortcode des Servers ohne dessen Text und ohne Adresse) und bleibt nach dem
-  Senden auf deinem Gerät. Es ist höchstens 64 KB groß; ist es voll, fallen die ältesten Einträge weg. Du kannst den
-  Anhang vor dem Senden entfernen. Absturzberichte enthalten es nie.
+- Feedback und Fehlerberichte kannst du in den Chat- und Mail-Listen sowie in den Einstellungen („Feedback senden“)
+  schreiben, oder einen Fehlerbericht im Menü einer Bubble (einer Mail im Chat, „Anzeigefehler melden“). Wie ein
+  Absturzbericht nennt ein Bericht die App-Version, die Android-Version sowie Hersteller und Modell des Geräts. WhyMail
+  hängt das lokale **Diagnoseprotokoll** an den Entwurf, wenn es vorhanden ist. Das Protokoll listet Ereignisse (Uhrzeit
+  auf die Minute, Art, Anzahl oder Fehlerklasse; ab Android 11 auch, wann und warum ein Prozess der App früher beendet
+  wurde und wie wichtig er Android dabei war, als Kennungen von Android ohne dessen Texte; bei Änderungen, die der
+  Mail-Server mehrmals abgelehnt hat, deren Art, etwa „gelesen“ oder „gelöscht“, und den Kurzcode des Servers ohne
+  dessen Text; bei einer Mail, die der Server endgültig abgelehnt hat, deren Fehlerart und den Antwortcode des Servers
+  ohne dessen Text und ohne Adresse) und bleibt nach dem Senden auf deinem Gerät. Es ist höchstens 64 KB groß; ist es
+  voll, fallen die ältesten Einträge weg. Du kannst den Anhang vor dem Senden entfernen. Absturzberichte enthalten es
+  nie.
 - Ein Bericht zu einer Bubble enthält technische Angaben, etwa die Parser-Version, ob ein Zitat oder eine Signatur
   erkannt wurde und wie groß die Textteile sind. WhyMail hängt die **Struktur der Mail** automatisch an: eine Textdatei
   mit diesen Angaben und dem Aufbau der Mail und ihrer Bubble. Darin ist jeder Buchstabe durch „a“ oder „A“ ersetzt
@@ -130,10 +131,10 @@ sind Angaben von Google, auf die wir keinen Einfluss haben.
   ihr Betreff wie bei einer Antwort oder Weiterleitung beginnt, ob sie eine Kopfzeile zum Abmelden von einem
   Newsletter hat und ob ihr Absender eine No-reply-Adresse ist (etwa noreply@). Du kannst auf den Anhang tippen, um
   ihn anzusehen, und ihn vor dem Senden entfernen.
-- WhyMail erkennt keine Screenshots. Über die Fotoauswahl des Systems kannst du Bilder an einen Fehlerbericht
-  anhängen. Ein Screenshot kann Mails zeigen. Die Fotoauswahl gibt der App nur die von dir gewählten Bilder,
-  ohne Speicherberechtigung. WhyMail sendet ein Bild unverändert, mit seinem Dateinamen und den Angaben, die in der
-  Datei stehen (bei Fotos zum Beispiel Zeit und Ort der Aufnahme).
+- WhyMail erkennt keine Screenshots. Über die Fotoauswahl des Systems kannst du Bilder an Feedback oder einen
+  Fehlerbericht anhängen. Ein Screenshot kann Mails zeigen. Die Fotoauswahl gibt der App nur die von dir gewählten
+  Bilder, ohne Speicherberechtigung. WhyMail sendet ein Bild unverändert, mit seinem Dateinamen und den Angaben, die in
+  der Datei stehen (bei Fotos zum Beispiel Zeit und Ort der Aufnahme).
 - Du siehst vor dem Senden alles, was gesendet wird. Du kannst eine Nachricht schreiben, Anhänge entfernen oder
   den ganzen Bericht verwerfen. Der technische Teil lässt sich nicht bearbeiten. Erst wenn du den Bericht sendest,
   verlässt er dein Gerät.
@@ -195,7 +196,7 @@ Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum
 
 # Privacy policy of WhyMail
 
-Last updated: 14 December 2026
+Last updated: 15 December 2026
 
 ## 1. Who is responsible
 
@@ -214,7 +215,7 @@ This is also the address for all questions about privacy.
   provider (IMAP and SMTP). Your Mails, addresses and your password **do not go to us**.
 - Everything the app stores of your Mails is **on your device**.
 - **No ads, no usage analytics, no tracking, no passing on or selling of data.**
-- Only you send reports about crashes and errors, after you have seen what is in them.
+- Only you send reports about crashes, errors or feedback, after you have seen what is in them.
 - The app loads images from the internet into a Mail only for senders you have allowed.
 - The app is meant for people aged 18 and over.
 
@@ -300,16 +301,16 @@ requested domain and a place at city or region level. These are statements of Go
 - A crash report contains the kind of error (class names), the stack of calls (names from the program code, with a line
   number), the version of the app, the version of Android, and the maker and model of the device. **No texts from error
   messages, no Mails, no addresses, no login details.**
-- You can also write a bug report from the lists of Chats and Mails, from Settings ("Report a bug"), or from the menu of
-  a Bubble (a Mail shown in a Chat, "Report display issue"). Like a crash report, it names the version of the app, the
-  version of Android, and the maker and model of the device. WhyMail attaches the local **diagnostics log** to the draft
-  when it is available. The log lists events (time to the minute, kind, count or error class; from Android 11 also when
-  and why a process of the app ended earlier and how important it was to Android then, as Android's codes without its
-  texts; for changes the mail server refused several times, their kind, such as "read" or "deleted", and the server's
-  short code without its text; for a Mail the server refused for good, the kind of error and the server's reply code,
-  without its text and without any address) and stays on your device after sending. It is at most 64 KB; when it is
-  full, the oldest entries drop out. You can remove the attachment before you send. Crash reports never include this
-  log.
+- You can also send feedback or a bug report from the lists of Chats and Mails or from Settings ("Send feedback"), or
+  report a Bubble from its menu (a Mail shown in a Chat, "Report display issue"). Like a crash report, such a report
+  names the version of the app, the version of Android, and the maker and model of the device. WhyMail attaches the
+  local **diagnostics log** to the draft when it is available. The log lists events (time to the minute, kind, count or
+  error class; from Android 11 also when and why a process of the app ended earlier and how important it was to Android
+  then, as Android's codes without its texts; for changes the mail server refused several times, their kind, such as
+  "read" or "deleted", and the server's short code without its text; for a Mail the server refused for good, the kind
+  of error and the server's reply code, without its text and without any address) and stays on your device after
+  sending. It is at most 64 KB; when it is full, the oldest entries drop out. You can remove the attachment before you
+  send. Crash reports never include this log.
 - A report about a Bubble adds technical facts such as the parser version, whether it found a quote or signature, and
   the sizes of the text parts. WhyMail attaches the **structure of the Mail** by default: a text file with these facts
   and the shape of the Mail and its Bubble. In it, every letter is replaced by "a" or "A" (capitals stay visible), every
@@ -322,7 +323,7 @@ requested domain and a place at city or region level. These are statements of Go
   another one, whether its subject starts like a reply or a forward, whether it has a header to unsubscribe from a
   newsletter, and whether its sender is a no-reply address (such as noreply@). You can tap the attachment to preview
   it and remove it before sending.
-- WhyMail does not detect screenshots. You can choose images for a bug report with the system photo picker.
+- WhyMail does not detect screenshots. You can choose images for feedback or a bug report with the system photo picker.
   A screenshot can show Mails. The picker gives WhyMail access only to the images you choose, with no storage
   permission. WhyMail sends an image as it is, with its file name and the details stored in the file (for photos, for
   example, the time and place they were taken).
