@@ -6,11 +6,14 @@ allowBuilds:
 # versions, so it does nothing once miniflare asks for a patched version itself: then delete it.
 overrides:
   'undici@>=7.0.0 <7.30.1': 7.30.1
-  # svgo 4.1.0 (inside astro) asks for css-select ^6, and that for css-what ^7. css-what before 8.1.0
-  # has three moderate findings (GHSA-4x64-245j-54h4, GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff,
-  # found by Dependabot on 2026-12-15). 8.x only became ESM-only, which css-select 6 handles. Delete
-  # this entry once svgo asks for css-select 7 (css-what ^8) itself.
+  # svgo 4.1.0 (inside astro) asks for css-what ^7 and css-select ^6, and that for domutils ^3. Both
+  # have known findings: css-what before 8.1.0 three moderate ones (GHSA-4x64-245j-54h4,
+  # GHSA-2xp8-p559-r942, GHSA-9j36-46c5-8qff, found by Dependabot on 2026-12-15), domutils up to
+  # 4.0.2 two rated high (GHSA-42h4-gpjh-8xhf, GHSA-67qx-9g9r-35qr, found by pnpm audit on
+  # 2026-12-23). css-select 7 asks for the patched major versions of both. Delete both entries once
+  # svgo asks for css-select 7 and css-what 8 itself.
   'css-what@>=2.0.0 <8.1.0': 8.1.0
+  'css-select@6': 7.0.0
 # picomatch up to 4.0.7 (the newest version, 2026-11-18) has a ReDoS through extglob patterns such as
 # +(*) (GHSA-fc5q-39xc-vjpf, rated high on 2026-11-17, no patched version exists). picomatch is only
 # used by build and test tools (astro, vite, vitest, eslint, lint-staged) on patterns from their own
