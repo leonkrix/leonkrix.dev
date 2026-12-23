@@ -2,13 +2,13 @@ import ContactEmail from '@/components/legal/whymail/ContactEmail.astro';
 import PublisherAddress from '@/components/legal/whymail/PublisherAddress.astro';
 import PublisherName from '@/components/legal/whymail/PublisherName.astro';
 
-{/* Made by scripts/whymail-policy.ts from privacy-policy.upstream.md (sha256 54c3980e9fba75d291ac78022630243c24c6d58e47185bcfd93b6db1bfdadd7d). Do not edit by hand: change the text in the repository of the app, then run `pnpm whymail-policy sync <file>`. */}
+{/* Made by scripts/whymail-policy.ts from privacy-policy.upstream.md (sha256 dd7a9610231b6afddb91d9316fff315ad5576ab6b0c4bc16e10d5da18d5ee59d). Do not edit by hand: change the text in the repository of the app, then run `pnpm whymail-policy sync <file>`. */}
 
 <section lang="en" id="en" aria-labelledby="whymail-en">
 
 <h2 id="whymail-en">Privacy policy of WhyMail</h2>
 
-Last updated: 15 December 2026
+Last updated: 22 December 2026
 
 ### 1. Who is responsible
 
@@ -32,7 +32,7 @@ This is also the address for all questions about privacy.
   provider (IMAP and SMTP). Your Mails, addresses and your password **do not go to us**.
 - Everything the app stores of your Mails is **on your device**.
 - **No ads, no usage analytics, no tracking, no passing on or selling of data.**
-- Only you send reports about crashes, errors or feedback, after you have seen what is in them.
+- Only you send reports about crashes, errors or feedback. Before that, you see the text and which files are attached.
 - The app loads images from the internet into a Mail only for senders you have allowed.
 - The app is meant for people aged 18 and over.
 
@@ -40,6 +40,11 @@ This is also the address for all questions about privacy.
 
 - Your login details for the mail account: the address, the user name and the servers of your provider. The password
   is encrypted with a key from the Android Keystore and leaves the device only on its way to your email provider.
+- For a **personal Microsoft account** (outlook.com, hotmail.com, live.com and similar) the app stores no password
+  but the **refresh token** that Microsoft issues after you sign in, and the identifier of your Microsoft account. Both
+  are encrypted with a key from the Android Keystore; the token leaves the device only on its way to Microsoft. With it
+  the app gets short-lived access tokens from Microsoft, which it keeps only in memory until they expire or the app
+  closes, never in the device's storage. As the name on your Mails the app takes the name of your Microsoft account.
 - Your Mails (headers, texts, attachments), the Chats and Contacts that the app forms from them, drafts, Mails and
   changes that are not sent yet, a search index and your settings, also those of a Chat or Contact (for example
   muted, pinned, unsubscribed, images allowed). The encryption of your device protects the Mails.
@@ -50,9 +55,10 @@ This is also the address for all questions about privacy.
 - Attachments are in the private storage of the app. The app needs no access to your files for that. WhyMail downloads
   the attachments of Mails of the last 30 days **automatically in the background** from your email provider, without
   a tap of yours, at the moment up to 10 MB a file and while enough storage is free. Under "Auto-download attachments"
-  in the settings you choose whether that happens on Wi-Fi only (the default), also on mobile data, or not at all. The
-  app loads all others when you tap them. "Delete downloaded attachments" removes them from the device again. Files of
-  Mails that are not fully sent yet are kept.
+  in the settings you choose whether that happens on Wi-Fi only (the default), also on mobile data, or not at all.
+  Regardless of that, the app loads pictures that are part of the text of a Mail (up to 10 MB each) when you open the
+  Mail, also on mobile data. It loads all other attachments when you tap them or forward the Mail. "Delete downloaded
+  attachments" removes them from the device again. Files of Mails that are not fully sent yet are kept.
 - **What Android and other apps get of it:**
   - A notification about a new Mail shows the sender and the beginning of the Mail (up to 100 characters), or else
     the subject. For the lock screen see section 6.
@@ -67,11 +73,11 @@ This is also the address for all questions about privacy.
   - When you copy text from a Mail, it is in Android's clipboard.
 - **None of this goes into a cloud backup or to a new device.** On a new device you add the Account again and the Mails
   come from the server.
-- **Deleting:** "Sign out" in the settings deletes everything of that Account from the device: Mails, Chats,
-  Contacts, attachments, drafts, the password and the cached images of the Mail view. What stays: files you put
-  somewhere with "Save as", crash reports, the diagnostics log (section 5) and settings of the app that belong to no
-  Account (for example the theme). When you uninstall the app, Android deletes all its data. The Mails on your
-  provider's server are not touched.
+- **Deleting:** "Sign out" in the settings deletes everything of that Account from the device: Mails, Chats, Contacts,
+  attachments, drafts, the password (for Microsoft accounts the refresh token and the account identifier) and the cached
+  images of the Mail view. What stays: files you put somewhere with "Save as", crash reports, the diagnostics log
+  (section 5) and settings of the app that belong to no Account (for example the theme). When you uninstall the app,
+  Android deletes all its data. The Mails on your provider's server are not touched.
 
 ### 4. What the app sends over the network
 
@@ -87,6 +93,16 @@ This is also the address for all questions about privacy.
 | The DNS server of your network | before every connection: looking up the address of the server, as with every app | the name of the server (for example `autoconfig.` with your domain) and the IP address of your device; not encrypted unless Android encrypts DNS ("Private DNS"). The name of the server also stands unencrypted in the setup of the TLS connection |
 
 </div>
+
+**Signing in with Microsoft.** For a personal Microsoft account you sign in on Microsoft's page, in your browser.
+**WhyMail never sees your Microsoft password.** The app opens `login.microsoftonline.com` with your address as the
+suggestion for the sign-in field; after you agree, Microsoft hands the app a code, which it sends back to Microsoft
+over HTTPS and exchanges for the tokens. After that the app fetches your Mails from `outlook.office365.com` and
+logs in there with the access token. Microsoft sees the IP address of your device and that WhyMail has access to your
+account. Whether and how long Microsoft stores data about it is set by its privacy policy. Mails you send from such
+an account go over HTTPS to Microsoft Graph (`graph.microsoft.com`) instead of an SMTP server; Microsoft sends them
+and keeps the copy in Sent. You can take the access back at any time at `https://account.live.com/consent/Manage`;
+the app then says that you need to sign in again.
 
 Never sent when looking for the server settings: the part of your address before the @, the whole address and the
 password. If one of these servers redirects, the app follows at most three redirects, over HTTPS only; each server it is
@@ -130,8 +146,13 @@ requested domain and a place at city or region level. These are statements of Go
   then, as Android's codes without its texts; for changes the mail server refused several times, their kind, such as
   "read" or "deleted", and the server's short code without its text; for a Mail the server refused for good, the kind
   of error and the server's reply code, without its text and without any address) and stays on your device after
-  sending. It is at most 64 KB; when it is full, the oldest entries drop out. You can remove the attachment before you
-  send. Crash reports never include this log.
+  sending. It also holds, at most once an hour, how many syncs ran since the last such entry and how long that period
+  was, what started them, how many Mails and texts they loaded, how many attachments the app could not load by itself,
+  by the kind of reason, and how much data had already arrived for those, and how much data and how many data packets
+  the app sent and received; and, once per start of the app and Account (a second time if the number for the Inbox is
+  known only later), how many Mails are in the Inbox and Sent folders (rounded from 100 on, such as 48,000 instead of
+  48,123) and which of three technical features the mail server offers. It is at most 64 KB; when it is full, the oldest
+  entries drop out. You can remove the attachment before you send. Crash reports never include this log.
 - A report about a Bubble adds technical facts such as the parser version, whether it found a quote or signature, and
   the sizes of the text parts. WhyMail attaches the **structure of the Mail** by default: a text file with these facts
   and the shape of the Mail and its Bubble. In it, every letter is replaced by "a" or "A" (capitals stay visible), every
@@ -142,14 +163,17 @@ requested domain and a place at city or region level. These are statements of Go
   letter per line says whether the line is new or also in the Mail that was answered; that Mail itself is not included.
   The subject, sender and headers stay out; only a few yes/no facts about them are in it: whether the Mail answers
   another one, whether its subject starts like a reply or a forward, whether it has a header to unsubscribe from a
-  newsletter, and whether its sender is a no-reply address (such as noreply@). You can tap the attachment to preview
-  it and remove it before sending.
+  newsletter, whether its sender is a no-reply address (such as noreply@), and whether the app left out the first line
+  of the Bubble because it held only the sender's name. You can tap the attachment to preview its beginning and remove
+  it before sending.
 - WhyMail does not detect screenshots. You can choose images for feedback or a bug report with the system photo picker.
   A screenshot can show Mails. The picker gives WhyMail access only to the images you choose, with no storage
   permission. WhyMail sends an image as it is, with its file name and the details stored in the file (for photos, for
   example, the time and place they were taken).
-- You see everything that will be sent. You can write a message, remove attachments, or discard the whole report.
-  The technical part is read-only. Nothing in a report leaves the device until you send it.
+- Before you send, you see the whole text of the report and which files are attached. You can view the beginning of the
+  structure of the Mail (up to 4,000 characters); the diagnostics log cannot be opened before sending. You can write a
+  message, remove attachments, or discard the whole report. The technical part is read-only. Nothing in a report leaves
+  the device until you send it.
 - The report goes as a normal Mail **from your Account** to <ContactEmail />. The team sees your sender address
   in the header of the Mail. The mailbox is at Google (Gmail). The team deletes reports once the error is fixed, after
   12 months at the latest. As with every Mail you send, a copy is in your "Sent" folder, at your email provider and in
@@ -190,6 +214,11 @@ through WhyMail (section 5).
 - When the app looks for the server settings or loads images, your IP address can reach servers outside the EU
   (Mozilla, Google Public DNS for the MX lookup, the servers of the images). We have no influence on how they process
   it.
+- Your Mails, your email address and your IP address go to your email provider. Depending on the provider, for example
+  Microsoft or Google, they can also be processed on servers outside the EU. We have no influence on that; your
+  provider's privacy policy applies.
+- Reports that you send to the team are in our mailbox at Google (Gmail), with your sender address and everything you
+  send along. Google can also process them on servers outside the EU. Section 5 says when we delete them.
 
 ### 9. Your rights
 
@@ -209,7 +238,7 @@ If the app changes so that it sends or stores other data, we change this policy 
 
 <h2 id="whymail-de">Datenschutzerklärung WhyMail</h2>
 
-Stand: 15. Dezember 2026
+Stand: 22. Dezember 2026
 
 ### 1. Wer verantwortlich ist
 
@@ -233,7 +262,8 @@ Das ist auch die Adresse für alle Fragen zum Datenschutz.
   Mailanbieters (IMAP und SMTP). Deine Mails, Adressen und dein Passwort gehen **nicht an uns**.
 - Alles, was die App von deinen Mails speichert, liegt **auf deinem Gerät**.
 - **Keine Werbung, keine Nutzungsanalyse, kein Tracking, keine Weitergabe oder Verkauf von Daten.**
-- Berichte über Abstürze und Fehler sowie Feedback schickst nur du, nachdem du gesehen hast, was drinsteht.
+- Berichte über Abstürze und Fehler sowie Feedback schickst nur du. Vorher siehst du den Text und welche Dateien
+  angehängt sind.
 - Bilder aus dem Internet lädt die App in einer Mail nur für Absender, bei denen du es erlaubt hast.
 - Die App ist für Personen ab 18 Jahren gedacht.
 
@@ -241,9 +271,15 @@ Das ist auch die Adresse für alle Fragen zum Datenschutz.
 
 - Deine Zugangsdaten zum Mailkonto: Adresse, Benutzername und die Server deines Anbieters. Das Passwort ist mit einem
   Schlüssel aus dem Android Keystore verschlüsselt und verlässt das Gerät nur auf dem Weg zu deinem Mailanbieter.
+- Bei einem **persönlichen Microsoft-Konto** (outlook.com, hotmail.com, live.com und ähnliche) speichert die App kein
+  Passwort, sondern das **Aktualisierungstoken (Refresh-Token)**, das Microsoft nach deiner Anmeldung ausgibt, und die
+  Kennung deines Microsoft-Kontos. Beide sind mit einem Schlüssel aus dem Android Keystore verschlüsselt; das Token
+  verlässt das Gerät nur auf dem Weg zu Microsoft. Damit holt die App bei Microsoft kurzlebige Zugriffsschlüssel, die
+  sie nur im Arbeitsspeicher hält, bis sie ablaufen oder die App beendet wird, nie im Speicher des Geräts. Als Namen
+  für deine Mails übernimmt die App den Namen deines Microsoft-Kontos.
 - Deine Mails (Kopfzeilen, Texte, Anhänge), die Chats und Kontakte, die die App daraus bildet, Entwürfe, noch nicht
   gesendete Mails und Änderungen, ein Suchindex und deine Einstellungen, auch die je Chat und Kontakt (zum Beispiel
-  stumm, angeheftet, abgemeldet, Bilder erlaubt). Die Mails schützt die Verschlüsselung deines Geräts.
+  stumm, angeheftet, abbestellt, Bilder erlaubt). Die Mails schützt die Verschlüsselung deines Geräts.
 - WhyMail lädt nach und nach **die Mails deines Kontos** von deinem Mailanbieter auf das Gerät: zuerst die der letzten
   30 Tage, danach die älteren (aus dem Spam-Ordner nur die der letzten 30 Tage). Ältere Mails lädt die App im WLAN
   ohne Grenze, über mobile Daten höchstens 90 Tage zurück, und nur solange mindestens 1 GB Speicher frei ist.
@@ -251,8 +287,10 @@ Das ist auch die Adresse für alle Fragen zum Datenschutz.
   Anhänge von Mails der letzten 30 Tage **automatisch im Hintergrund** von deinem Mailanbieter, ohne dass du sie
   antippst, zurzeit bis 10 MB je Datei und solange genug Speicher frei ist. In den Einstellungen wählst du unter
   „Anhänge automatisch laden“, ob das nur per WLAN geschieht (so ist es voreingestellt), auch über mobile Daten oder
-  gar nicht. Alle anderen lädt die App, wenn du sie antippst. „Geladene Anhänge löschen“ entfernt sie wieder vom Gerät.
-  Dateien von Mails, die noch nicht fertig gesendet sind, bleiben dabei erhalten.
+  gar nicht. Unabhängig davon lädt die App Bilder, die im Text einer Mail stecken (bis 10 MB je Bild), wenn du die Mail
+  öffnest, auch über mobile Daten. Alle anderen Anhänge lädt sie, wenn du sie antippst oder die Mail weiterleitest.
+  „Geladene Anhänge löschen“ entfernt sie wieder vom Gerät. Dateien von Mails, die noch nicht fertig gesendet sind,
+  bleiben dabei erhalten.
 - **Was Android und andere Apps davon bekommen:**
   - Eine Benachrichtigung über eine neue Mail zeigt den Absender und den Anfang der Mail (bis zu 100 Zeichen), sonst
     den Betreff. Zum Sperrbildschirm siehe Abschnitt 6.
@@ -267,11 +305,12 @@ Das ist auch die Adresse für alle Fragen zum Datenschutz.
   - Kopierst du Text aus einer Mail, liegt er in der Zwischenablage von Android.
 - **Nichts davon kommt in ein Cloud-Backup oder auf ein neues Gerät.** Auf einem neuen Gerät legst du das Konto neu an,
   die Mails kommen vom Server.
-- **Löschen:** „Abmelden“ in den Einstellungen löscht alles von diesem Konto auf dem Gerät: Mails, Chats,
-  Kontakte, Anhänge, Entwürfe, das Passwort und die zwischengespeicherten Bilder der Mail-Ansicht. Es bleiben Dateien,
-  die du mit „Speichern unter“ abgelegt hast, sowie Absturzberichte, das Diagnoseprotokoll (Abschnitt 5) und
-  Einstellungen der App, die zu keinem Konto gehören (zum Beispiel das Design). Beim Deinstallieren der App löscht
-  Android alle Daten der App. Die Mails auf dem Server deines Anbieters bleiben unberührt.
+- **Löschen:** „Abmelden“ in den Einstellungen löscht alles von diesem Konto auf dem Gerät: Mails, Chats, Kontakte,
+  Anhänge, Entwürfe, das Passwort (bei Microsoft-Konten das Refresh-Token und die Kontokennung) und die
+  zwischengespeicherten Bilder der Mail-Ansicht. Es bleiben Dateien, die du mit „Speichern unter“ abgelegt hast, sowie
+  Absturzberichte, das Diagnoseprotokoll (Abschnitt 5) und Einstellungen der App, die zu keinem Konto gehören (zum
+  Beispiel das Design). Beim Deinstallieren der App löscht Android alle Daten der App. Die Mails auf dem Server deines
+  Anbieters bleiben unberührt.
 
 ### 4. Was die App über das Netz sendet
 
@@ -288,6 +327,17 @@ Das ist auch die Adresse für alle Fragen zum Datenschutz.
 
 </div>
 
+**Anmeldung bei Microsoft.** Bei einem persönlichen Microsoft-Konto meldest du dich auf der Seite von Microsoft an, in
+deinem Browser. **WhyMail sieht dein Microsoft-Passwort nie.** Die App öffnet dazu `login.microsoftonline.com` mit
+deiner Adresse als Vorschlag für das Anmeldefeld; nach deiner Zustimmung gibt Microsoft der App einen Code zurück, den
+sie über HTTPS an Microsoft zurückschickt und gegen die Tokens tauscht. Danach holt die App deine Mails bei
+`outlook.office365.com` und meldet sich dort mit dem Zugriffsschlüssel an. Microsoft sieht dabei die IP-Adresse deines
+Geräts und, dass WhyMail Zugriff auf dein Konto hat. Ob und wie lange Microsoft Daten dazu speichert, regelt dessen
+Datenschutzerklärung. Mails, die du von einem solchen Konto sendest, schickt die App über HTTPS an Microsoft Graph
+(`graph.microsoft.com`) statt an einen SMTP-Server; Microsoft verschickt sie und legt die Kopie unter „Gesendet“ ab.
+Den Zugriff nimmst du jederzeit auf `https://account.live.com/consent/Manage` zurück; die App meldet dann, dass du
+dich neu anmelden musst.
+
 Nie übertragen werden bei der Suche nach den Servereinstellungen der Teil deiner Adresse vor dem @, die ganze Adresse
 und das Passwort. Leitet einer dieser Server weiter, folgt die App höchstens drei Weiterleitungen, nur über HTTPS; auch
 jeder Server, an den weitergeleitet wird, sieht dann die IP-Adresse deines Geräts.
@@ -303,12 +353,12 @@ im Kontakt des Absenders mit dem Schalter „Bilder aus dem Internet laden“ zu
 zwischen; „Abmelden“ löscht sie. Die Ansicht ist eine Komponente von Android (WebView): WhyMail hat ihre
 Nutzungsberichte an Google und ihre Prüfung von Adressen bei Google (Safe Browsing) abgeschaltet.
 
-**Links und Abmelden.** Ein Link in einer Mail öffnet sich in deinem Browser oder einer anderen App, erst nach deinem
+**Links und Abbestellen.** Ein Link in einer Mail öffnet sich in deinem Browser oder einer anderen App, erst nach deinem
 Tipp. Bei Weblinks zeigt WhyMail vorher, wohin sie führen (mit „Vor dem Öffnen von Links fragen“ abschaltbar; bei
 verdächtigen Links immer). Ein Link auf eine Mail-Adresse öffnet eine neue Mail in WhyMail, einer auf eine Telefonnummer
-die Telefon-App. „Abmelden“ bei einem Newsletter fragt zuerst und öffnet dann die Abmeldeseite des Absenders in deinem
-Browser oder sendet eine Mail aus deinem Konto an seine Abmeldeadresse. Die App selbst stellt dabei keine Anfrage an den
-Absender.
+die Telefon-App. „Abbestellen“ bei einem Newsletter fragt zuerst und öffnet dann die Abmeldeseite des Absenders in
+deinem Browser oder sendet eine Mail aus deinem Konto an seine Abmeldeadresse. Die App selbst stellt dabei keine Anfrage
+an den Absender.
 
 Beim Nachschlagen des Mailservers (MX) sendet die App die Anfrage über HTTPS an Google Public DNS. Nach eigenen
 Angaben speichert Google die Anfrage samt IP-Adresse in temporären Protokollen, die es normalerweise innerhalb von
@@ -333,9 +383,15 @@ sind Angaben von Google, auf die wir keinen Einfluss haben.
   wurde und wie wichtig er Android dabei war, als Kennungen von Android ohne dessen Texte; bei Änderungen, die der
   Mail-Server mehrmals abgelehnt hat, deren Art, etwa „gelesen“ oder „gelöscht“, und den Kurzcode des Servers ohne
   dessen Text; bei einer Mail, die der Server endgültig abgelehnt hat, deren Fehlerart und den Antwortcode des Servers
-  ohne dessen Text und ohne Adresse) und bleibt nach dem Senden auf deinem Gerät. Es ist höchstens 64 KB groß; ist es
-  voll, fallen die ältesten Einträge weg. Du kannst den Anhang vor dem Senden entfernen. Absturzberichte enthalten es
-  nie.
+  ohne dessen Text und ohne Adresse) und bleibt nach dem Senden auf deinem Gerät. Außerdem steht darin höchstens einmal
+  pro Stunde, wie viele Synchronisationen seit dem letzten solchen Eintrag liefen und wie lang dieser Zeitraum war, was
+  sie ausgelöst hat, wie viele Mails und Texte sie geladen haben, wie viele Anhänge die App nicht von selbst laden
+  konnte, nach Art des Grundes, und wie viele Daten dafür schon angekommen waren, und wie viele Daten und Datenpakete
+  die App gesendet und empfangen hat; und einmal pro Start der App und Konto (ein zweites Mal, wenn die Zahl für den
+  Posteingang erst später feststeht), wie viele Mails im Posteingang und im Ordner „Gesendet“ liegen (ab 100 gerundet,
+  etwa 48.000 statt 48.123), und welche von drei technischen Funktionen der Mail-Server anbietet. Es ist höchstens 64 KB
+  groß; ist es voll, fallen die ältesten Einträge weg. Du kannst den Anhang vor dem Senden entfernen. Absturzberichte
+  enthalten es nie.
 - Ein Bericht zu einer Bubble enthält technische Angaben, etwa die Parser-Version, ob ein Zitat oder eine Signatur
   erkannt wurde und wie groß die Textteile sind. WhyMail hängt die **Struktur der Mail** automatisch an: eine Textdatei
   mit diesen Angaben und dem Aufbau der Mail und ihrer Bubble. Darin ist jeder Buchstabe durch „a“ oder „A“ ersetzt
@@ -347,15 +403,17 @@ sind Angaben von Google, auf die wir keinen Einfluss haben.
   neu ist oder auch in der beantworteten Mail steht; diese Mail selbst ist nicht enthalten. Betreff, Absender und
   Kopfzeilen bleiben draußen; nur einige Ja/Nein-Angaben dazu stehen darin: ob die Mail eine andere beantwortet, ob
   ihr Betreff wie bei einer Antwort oder Weiterleitung beginnt, ob sie eine Kopfzeile zum Abmelden von einem
-  Newsletter hat und ob ihr Absender eine No-reply-Adresse ist (etwa noreply@). Du kannst auf den Anhang tippen, um
-  ihn anzusehen, und ihn vor dem Senden entfernen.
+  Newsletter hat, ob ihr Absender eine No-reply-Adresse ist (etwa noreply@) und ob die App die erste Zeile der Bubble
+  weggelassen hat, weil dort nur der Name des Absenders stand. Du kannst auf den Anhang tippen, um den Anfang
+  anzusehen, und ihn vor dem Senden entfernen.
 - WhyMail erkennt keine Screenshots. Über die Fotoauswahl des Systems kannst du Bilder an Feedback oder einen
   Fehlerbericht anhängen. Ein Screenshot kann Mails zeigen. Die Fotoauswahl gibt der App nur die von dir gewählten
   Bilder, ohne Speicherberechtigung. WhyMail sendet ein Bild unverändert, mit seinem Dateinamen und den Angaben, die in
   der Datei stehen (bei Fotos zum Beispiel Zeit und Ort der Aufnahme).
-- Du siehst vor dem Senden alles, was gesendet wird. Du kannst eine Nachricht schreiben, Anhänge entfernen oder
-  den ganzen Bericht verwerfen. Der technische Teil lässt sich nicht bearbeiten. Erst wenn du den Bericht sendest,
-  verlässt er dein Gerät.
+- Du siehst vor dem Senden den ganzen Text des Berichts und welche Dateien angehängt sind. Von der Struktur der Mail
+  kannst du den Anfang ansehen (bis zu 4.000 Zeichen); das Diagnoseprotokoll lässt sich vor dem Senden nicht öffnen. Du
+  kannst eine Nachricht schreiben, Anhänge entfernen oder den ganzen Bericht verwerfen. Der technische Teil lässt sich
+  nicht bearbeiten. Erst wenn du den Bericht sendest, verlässt er dein Gerät.
 - Der Bericht geht als normale Mail **aus deinem Konto** an <ContactEmail />. Das Team sieht deine
   Absenderadresse im Kopf der Mail. Das Postfach liegt bei Google (Gmail). Das Team löscht Berichte, sobald der Fehler
   behoben ist, spätestens nach 12 Monaten. Wie bei jeder gesendeten Mail liegt eine Kopie in deinem Ordner „Gesendet“,
@@ -397,6 +455,12 @@ die Berichte, die du selbst über WhyMail sendest (Abschnitt 5).
 - Bei der Suche nach den Servereinstellungen und beim Laden von Bildern kann deine IP-Adresse an Server außerhalb der
   EU gelangen (Mozilla, beim MX-Nachschlagen Google Public DNS, die Server der Bilder). Wir haben keinen Einfluss
   darauf, wie diese sie verarbeiten.
+- Deine Mails, deine E-Mail-Adresse und deine IP-Adresse gehen an deinen Mailanbieter. Je nach Anbieter, zum Beispiel
+  Microsoft oder Google, können sie auch auf Servern außerhalb der EU verarbeitet werden. Darauf haben wir keinen
+  Einfluss; es gilt die Datenschutzerklärung deines Anbieters.
+- Berichte, die du an das Team sendest, liegen in unserem Postfach bei Google (Gmail), mit deiner Absenderadresse und
+  allem, was du mitschickst. Google kann sie auch auf Servern außerhalb der EU verarbeiten. Wann wir sie löschen, steht
+  in Abschnitt 5.
 
 ### 9. Deine Rechte
 
