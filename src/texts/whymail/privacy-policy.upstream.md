@@ -1,6 +1,6 @@
 # Datenschutzerklärung WhyMail
 
-Stand: 22. Dezember 2026
+Stand: 27. Dezember 2026
 
 ## 1. Wer verantwortlich ist
 
@@ -21,7 +21,8 @@ Das ist auch die Adresse für alle Fragen zum Datenschutz.
 - **Keine Werbung, keine Nutzungsanalyse, kein Tracking, keine Weitergabe oder Verkauf von Daten.**
 - Berichte über Abstürze und Fehler sowie Feedback schickst nur du. Vorher siehst du den Text und welche Dateien
   angehängt sind.
-- Bilder aus dem Internet lädt die App in einer Mail nur für Absender, bei denen du es erlaubt hast.
+- Bilder aus dem Internet lädt die App in einer Mail nur für Absender, bei denen du es erlaubt hast, und in einer Mail
+  von deiner eigenen Adresse nur für diese Mail.
 - Die App ist für Personen ab 18 Jahren gedacht.
 
 ## 3. Was auf deinem Gerät gespeichert wird
@@ -49,8 +50,10 @@ Das ist auch die Adresse für alle Fragen zum Datenschutz.
   „Geladene Anhänge löschen“ entfernt sie wieder vom Gerät. Dateien von Mails, die noch nicht fertig gesendet sind,
   bleiben dabei erhalten.
 - **Was Android und andere Apps davon bekommen:**
-  - Eine Benachrichtigung über eine neue Mail zeigt den Absender und den Anfang der Mail (bis zu 100 Zeichen), sonst
-    den Betreff. Zum Sperrbildschirm siehe Abschnitt 6.
+  - Eine Benachrichtigung über eine neue Mail zeigt den Absender und den Anfang der Mail (bis zu 100 Zeichen). In
+    einem Chat mit einer Person oder einem Dienst steht der Betreff davor (bis zu 50 Zeichen); ohne Text zeigt sie
+    nur den Betreff. In einem Gruppenchat ohne Text zeigt sie den Betreff, wie er in der Mail steht (bis zu 100
+    Zeichen). Zum Sperrbildschirm siehe Abschnitt 6.
   - Für einen Chat mit neuer Mail gibt die App Android eine Verknüpfung: den Titel des Chats, Namen und Adressen der
     Absender und ein Bild mit Anfangsbuchstaben. Damit zeigt Android die Benachrichtigung als Unterhaltung und, wenn
     du es erlaubst, als schwebendes Chat-Fenster.
@@ -77,7 +80,7 @@ Das ist auch die Adresse für alle Fragen zum Datenschutz.
 | Server unter der Domain deiner Adresse (`autoconfig.` mit deiner Domain und die Domain selbst) und die Konfigurationsdatenbank von Mozilla (`autoconfig.thunderbird.net`), über HTTPS | die Servereinstellungen zu deiner Adresse finden, wenn du ein Konto anlegst | die **Domain** deiner Adresse (der Teil nach dem @) und die IP-Adresse deines Geräts |
 | Google Public DNS (`dns.google`) über HTTPS | wenn dort nichts gefunden wurde: den Mailserver der Domain nachschlagen (MX) | die Domain und die IP-Adresse deines Geräts |
 | Server unter dem Namen der gefundenen Mailserver (höchstens drei, auch unter ihren übergeordneten Domains) und noch einmal die Datenbank von Mozilla, über HTTPS | dort nach den Servereinstellungen fragen | den Namen des Mailservers oder seiner Domain und die IP-Adresse deines Geräts |
-| Server, auf denen Bilder einer Mail liegen (der Absender der Mail bestimmt sie), über HTTPS | Bilder in einer Mail anzeigen, **nur für Absender, bei denen du es erlaubt hast** | die Adresse des Bildes, die IP-Adresse deines Geräts und was die Browser-Komponente von Android bei jeder Anfrage mitsendet: ihre Kennung (sie nennt die Android-Version und kann das Gerätemodell nennen), die Sprachen deines Geräts und je nach Version den Namen der App; keine Cookies |
+| Server, auf denen Bilder einer Mail liegen (der Absender der Mail bestimmt sie), über HTTPS | Bilder in einer Mail anzeigen, **nur für Absender, bei denen du es erlaubt hast, und in einer Mail von deiner eigenen Adresse nur, solange du sie nach „Für diese Mail laden“ geöffnet hast** | die Adresse des Bildes, die IP-Adresse deines Geräts und was die Browser-Komponente von Android bei jeder Anfrage mitsendet: ihre Kennung (sie nennt die Android-Version und kann das Gerätemodell nennen), die Sprachen deines Geräts und je nach Version den Namen der App; keine Cookies |
 | der DNS-Server deines Netzwerks | vor jeder Verbindung die Adresse des Servers nachschlagen, wie bei jeder App | den Namen des Servers (zum Beispiel `autoconfig.` mit deiner Domain) und die IP-Adresse deines Geräts; unverschlüsselt, außer Android verschlüsselt DNS („Privates DNS“). Der Name des Servers steht außerdem unverschlüsselt im Aufbau der TLS-Verbindung |
 
 **Anmeldung bei Microsoft.** Bei einem persönlichen Microsoft-Konto meldest du dich auf der Seite von Microsoft an, in
@@ -100,18 +103,21 @@ Mail läuft nicht (kein JavaScript), eingebettete Seiten und Eingabefelder sind 
 Bildern lädt die Ansicht nichts aus dem Internet. Bilder, die in der Mail selbst stecken, zeigt die App direkt. **Bilder
 aus dem Internet sind blockiert**, bis du im Hinweis über der Mail „Für diesen Absender immer laden“ antippst. Danach
 lädt die App die Bilder in Mails mit der Adresse dieses Absenders, auch in späteren, über HTTPS von den Servern, die die
-Mail nennt. Diese Server sehen dabei deine IP-Adresse und können erkennen, dass und wann du die Mail geöffnet hast; die
-Adresse eines Bildes kann dafür eine Kennung enthalten, die der Absender für dich vergeben hat. Du nimmst die Erlaubnis
-im Kontakt des Absenders mit dem Schalter „Bilder aus dem Internet laden“ zurück. Die Ansicht speichert geladene Bilder
-zwischen; „Abmelden“ löscht sie. Die Ansicht ist eine Komponente von Android (WebView): WhyMail hat ihre
-Nutzungsberichte an Google und ihre Prüfung von Adressen bei Google (Safe Browsing) abgeschaltet.
+Mail nennt; in Mails im Spam bleiben sie auch dann blockiert. Bei einer Mail von deiner eigenen Adresse bietet der
+Hinweis stattdessen „Für diese Mail laden“: Dann lädt die App die Bilder nur in dieser Mail und nur, solange du sie
+geöffnet hast; im Spam fehlt der Knopf. Dein eigener Kontakt hat keinen Schalter für Bilder. Die Server sehen beim Laden
+deine IP-Adresse und können erkennen, dass und wann du die Mail geöffnet hast; die Adresse eines Bildes kann dafür eine
+Kennung enthalten, die der Absender für dich vergeben hat. Du nimmst die Erlaubnis im Kontakt des Absenders mit dem
+Schalter „Bilder aus dem Internet laden“ zurück. Die Ansicht speichert geladene Bilder zwischen; „Abmelden“ löscht sie.
+Die Ansicht ist eine Komponente von Android (WebView): WhyMail hat ihre Nutzungsberichte an Google und ihre Prüfung von
+Adressen bei Google (Safe Browsing) abgeschaltet.
 
 **Links und Abbestellen.** Ein Link in einer Mail öffnet sich in deinem Browser oder einer anderen App, erst nach deinem
 Tipp. Bei Weblinks zeigt WhyMail vorher, wohin sie führen (mit „Vor dem Öffnen von Links fragen“ abschaltbar; bei
 verdächtigen Links immer). Ein Link auf eine Mail-Adresse öffnet eine neue Mail in WhyMail, einer auf eine Telefonnummer
-die Telefon-App. „Abbestellen“ bei einem Newsletter fragt zuerst und öffnet dann die Abmeldeseite des Absenders in
-deinem Browser oder sendet eine Mail aus deinem Konto an seine Abmeldeadresse. Die App selbst stellt dabei keine Anfrage
-an den Absender.
+die Telefon-App. „Newsletter abbestellen“ (oder „Abbestellen“) fragt zuerst und öffnet dann die Abmeldeseite des
+Absenders in deinem Browser oder sendet eine Mail aus deinem Konto an seine Abmeldeadresse. Die App selbst stellt dabei
+keine Anfrage an den Absender.
 
 Beim Nachschlagen des Mailservers (MX) sendet die App die Anfrage über HTTPS an Google Public DNS. Nach eigenen
 Angaben speichert Google die Anfrage samt IP-Adresse in temporären Protokollen, die es normalerweise innerhalb von
@@ -142,9 +148,12 @@ sind Angaben von Google, auf die wir keinen Einfluss haben.
   konnte, nach Art des Grundes, und wie viele Daten dafür schon angekommen waren, und wie viele Daten und Datenpakete
   die App gesendet und empfangen hat; und einmal pro Start der App und Konto (ein zweites Mal, wenn die Zahl für den
   Posteingang erst später feststeht), wie viele Mails im Posteingang und im Ordner „Gesendet“ liegen (ab 100 gerundet,
-  etwa 48.000 statt 48.123), und welche von drei technischen Funktionen der Mail-Server anbietet. Es ist höchstens 64 KB
-  groß; ist es voll, fallen die ältesten Einträge weg. Du kannst den Anhang vor dem Senden entfernen. Absturzberichte
-  enthalten es nie.
+  etwa 48.000 statt 48.123), und welche von drei technischen Funktionen der Mail-Server anbietet. Es hält auch fest,
+  wann der Dienst für „Sofort-Mail“ gestartet wurde oder sich beendet hat, was den Start angefordert hat (etwa das
+  Öffnen der App, ein Neustart des Geräts oder die regelmäßige Prüfung) und mit welchem Ergebnis, jeweils als festes
+  Wort. Bricht die Verbindung ab, die auf neue Mail wartet, hält es außerdem fest, wie sie abbrach (als festes Wort)
+  und wie viele Sekunden der Server davor nicht geantwortet hatte. Es ist höchstens 64 KB groß; ist es voll, fallen
+  die ältesten Einträge weg. Du kannst den Anhang vor dem Senden entfernen. Absturzberichte enthalten es nie.
 - Ein Bericht zu einer Bubble enthält technische Angaben, etwa die Parser-Version, ob ein Zitat oder eine Signatur
   erkannt wurde und wie groß die Textteile sind. WhyMail hängt die **Struktur der Mail** automatisch an: eine Textdatei
   mit diesen Angaben und dem Aufbau der Mail und ihrer Bubble. Darin ist jeder Buchstabe durch „a“ oder „A“ ersetzt
@@ -176,10 +185,10 @@ sind Angaben von Google, auf die wir keinen Einfluss haben.
 
 - **Internet und Netzwerkstatus:** zum Abrufen und Senden von Mails und um zu wissen, ob du online bist.
 - **Vordergrunddienst („besonderer Zweck“) und Benachrichtigungen:** WhyMail hält eine Verbindung zu deinem
-  Posteingang offen, damit neue Mails sofort ankommen. Dafür zeigt Android eine dauerhafte Benachrichtigung. Es gibt
-  keinen Push-Server von uns. In den Einstellungen kannst du „Sofort-Mail“ ausschalten; dann prüft die App alle
-  15 Minuten. Was eine Benachrichtigung auf dem Sperrbildschirm von der Mail zeigt, folgt der Einstellung deines
-  Geräts für vertrauliche Inhalte.
+  Posteingang offen, damit neue Mails sofort ankommen. Dafür zeigt Android eine dauerhafte Benachrichtigung. Du kannst
+  sie in Android ausblenden. Es gibt keinen Push-Server von uns. In den Einstellungen kannst du „Sofort-Mail“
+  ausschalten; dann prüft die App alle 15 Minuten. Was eine Benachrichtigung auf dem Sperrbildschirm von der Mail
+  zeigt, folgt der Einstellung deines Geräts für vertrauliche Inhalte.
 - **Vordergrunddienst („Datensynchronisierung“):** nur wenn du beim Laden älterer Mails „Im Hintergrund
   herunterladen“ antippst. Dann lädt WhyMail weiter, auch wenn die App geschlossen ist, und zeigt den Fortschritt in
   einer Benachrichtigung, in der du das Laden stoppen kannst.
@@ -231,7 +240,7 @@ Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum
 
 # Privacy policy of WhyMail
 
-Last updated: 22 December 2026
+Last updated: 27 December 2026
 
 ## 1. Who is responsible
 
@@ -251,7 +260,8 @@ This is also the address for all questions about privacy.
 - Everything the app stores of your Mails is **on your device**.
 - **No ads, no usage analytics, no tracking, no passing on or selling of data.**
 - Only you send reports about crashes, errors or feedback. Before that, you see the text and which files are attached.
-- The app loads images from the internet into a Mail only for senders you have allowed.
+- The app loads images from the internet into a Mail only for senders you have allowed, and in a Mail from your own
+  address only for that Mail.
 - The app is meant for people aged 18 and over.
 
 ## 3. What is stored on your device
@@ -278,8 +288,10 @@ This is also the address for all questions about privacy.
   Mail, also on mobile data. It loads all other attachments when you tap them or forward the Mail. "Delete downloaded
   attachments" removes them from the device again. Files of Mails that are not fully sent yet are kept.
 - **What Android and other apps get of it:**
-  - A notification about a new Mail shows the sender and the beginning of the Mail (up to 100 characters), or else
-    the subject. For the lock screen see section 6.
+  - A notification about a new Mail shows the sender and the beginning of the Mail (up to 100 characters). In a Chat
+    with one person or service the subject stands before it (up to 50 characters); without text it shows only the
+    subject. In a group Chat without text it shows the subject as written in the Mail (up to 100 characters). For the
+    lock screen see section 6.
   - For a Chat with new Mail the app gives Android a shortcut: the title of the Chat, the names and addresses of the
     senders and a picture with initials. With it Android shows the notification as a conversation and, if you allow
     it, as a floating chat window.
@@ -305,7 +317,7 @@ This is also the address for all questions about privacy.
 | Servers under the domain of your address (`autoconfig.` with your domain, and the domain itself) and the configuration database of Mozilla (`autoconfig.thunderbird.net`), over HTTPS | finding the server settings for your address when you add an Account | the **domain** of your address (the part after the @) and the IP address of your device |
 | Google Public DNS (`dns.google`) over HTTPS | if nothing was found there: looking up the mail server of the domain (MX) | the domain and the IP address of your device |
 | Servers under the name of the mail servers that were found (three at most, also under their parent domains) and the database of Mozilla once more, over HTTPS | asking there for the server settings | the name of the mail server or of its domain, and the IP address of your device |
-| Servers that hold the images of a Mail (the sender of the Mail chooses them), over HTTPS | showing images in a Mail, **only for senders you have allowed** | the address of the image, the IP address of your device and what Android's browser component sends with every request: its identifier (it names the Android version and can name the device model), the languages of your device and, depending on its version, the name of the app; no cookies |
+| Servers that hold the images of a Mail (the sender of the Mail chooses them), over HTTPS | showing images in a Mail, **only for senders you have allowed, and in a Mail from your own address only while it is open after "Load for this mail"** | the address of the image, the IP address of your device and what Android's browser component sends with every request: its identifier (it names the Android version and can name the device model), the languages of your device and, depending on its version, the name of the app; no cookies |
 | The DNS server of your network | before every connection: looking up the address of the server, as with every app | the name of the server (for example `autoconfig.` with your domain) and the IP address of your device; not encrypted unless Android encrypts DNS ("Private DNS"). The name of the server also stands unencrypted in the setup of the TLS connection |
 
 **Signing in with Microsoft.** For a personal Microsoft account you sign in on Microsoft's page, in your browser.
@@ -326,11 +338,14 @@ redirected to then sees the IP address of your device too.
 (no JavaScript), embedded pages and input fields are removed, cookies are off, and the view loads nothing from the
 internet but images. Images that are part of the Mail itself show directly. **Images from the internet are blocked**
 until you tap "Always load for this sender" in the note above the Mail. From then on the app loads the images in Mails
-that carry the address of that sender, later ones too, over HTTPS from the servers the Mail names. These servers see
-your IP address and can tell that and when you opened the Mail; the address of an image can hold an identifier that the
-sender made for you. You take the permission back with the switch "Load images from the internet" in the Contact of the
-sender. The view caches loaded images; "Sign out" deletes them. The view is a component of Android (WebView):
-WhyMail has turned off its usage reports to Google and its checks of addresses with Google (Safe Browsing).
+that carry the address of that sender, later ones too, over HTTPS from the servers the Mail names; in Mails in Spam they
+stay blocked even then. For a Mail from your own address the note offers "Load for this mail" instead: the app then
+loads the images in that Mail only, and only while you have it open; in Spam the button is missing. Your own Contact has
+no switch for images. When images load, these servers see your IP address and can tell that and when you opened the
+Mail; the address of an image can hold an identifier that the sender made for you. You take the permission back with the
+switch "Load images from the internet" in the Contact of the sender. The view caches loaded images; "Sign out" deletes
+them. The view is a component of Android (WebView): WhyMail has turned off its usage reports to Google and its checks of
+addresses with Google (Safe Browsing).
 
 **Links and Unsubscribe.** A link in a Mail opens in your browser or another app, only after you tap it. For web links
 WhyMail first shows where they lead (you can turn this off with "Ask before opening links"; for suspicious links it
@@ -365,8 +380,12 @@ requested domain and a place at city or region level. These are statements of Go
   by the kind of reason, and how much data had already arrived for those, and how much data and how many data packets
   the app sent and received; and, once per start of the app and Account (a second time if the number for the Inbox is
   known only later), how many Mails are in the Inbox and Sent folders (rounded from 100 on, such as 48,000 instead of
-  48,123) and which of three technical features the mail server offers. It is at most 64 KB; when it is full, the oldest
-  entries drop out. You can remove the attachment before you send. Crash reports never include this log.
+  48,123) and which of three technical features the mail server offers. It also notes when the service for "Instant
+  Mail" was started or stopped itself, what asked for the start (such as opening the app, a restart of the device or
+  the regular check) and with what result, each as a fixed word. When the connection that waits for new Mail breaks,
+  it also notes how it broke, as a fixed word, and for how many seconds the server had not answered before. It is at
+  most 64 KB; when it is full, the oldest entries drop out. You can remove the attachment before you send. Crash
+  reports never include this log.
 - A report about a Bubble adds technical facts such as the parser version, whether it found a quote or signature, and
   the sizes of the text parts. WhyMail attaches the **structure of the Mail** by default: a text file with these facts
   and the shape of the Mail and its Bubble. In it, every letter is replaced by "a" or "A" (capitals stay visible), every
@@ -397,9 +416,9 @@ requested domain and a place at city or region level. These are statements of Go
 
 - **Internet and network state:** to fetch and send Mails and to know whether you are online.
 - **Foreground service ("special use") and notifications:** WhyMail keeps a connection to your Inbox open so that new
-  Mail arrives at once. Android shows a permanent notification for it. There is no push server of ours. In the
-  settings you can turn off "Instant Mail"; the app then checks every 15 minutes. What a notification shows of a
-  Mail on the lock screen follows your device's setting for sensitive content.
+  Mail arrives at once. Android shows a permanent notification for it. You can hide it in Android. There is no push
+  server of ours. In the settings you can turn off "Instant Mail"; the app then checks every 15 minutes. What a
+  notification shows of a Mail on the lock screen follows your device's setting for sensitive content.
 - **Foreground service ("data sync"):** only when you tap "Download in the background" while older Mails download.
   WhyMail then goes on downloading when the app is closed, and shows the progress in a notification where you can
   stop it.
