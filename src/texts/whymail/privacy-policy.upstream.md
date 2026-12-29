@@ -1,6 +1,6 @@
 # Datenschutzerklärung WhyMail
 
-Stand: 27. Dezember 2026
+Stand: 28. Dezember 2026
 
 ## 1. Wer verantwortlich ist
 
@@ -221,8 +221,9 @@ die Berichte, die du selbst über WhyMail sendest (Abschnitt 5).
   Microsoft oder Google, können sie auch auf Servern außerhalb der EU verarbeitet werden. Darauf haben wir keinen
   Einfluss; es gilt die Datenschutzerklärung deines Anbieters.
 - Berichte, die du an das Team sendest, liegen in unserem Postfach bei Google (Gmail), mit deiner Absenderadresse und
-  allem, was du mitschickst. Google kann sie auch auf Servern außerhalb der EU verarbeiten. Wann wir sie löschen, steht
-  in Abschnitt 5.
+  allem, was du mitschickst. Google kann sie auch auf Servern außerhalb der EU verarbeiten. Für die USA gibt es einen
+  Angemessenheitsbeschluss der EU-Kommission (EU-US Data Privacy Framework); Google ist dafür zertifiziert. Wann wir
+  sie löschen, steht in Abschnitt 5.
 
 ## 9. Deine Rechte
 
@@ -240,7 +241,7 @@ Du kannst dich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, zum
 
 # Privacy policy of WhyMail
 
-Last updated: 27 December 2026
+Last updated: 28 December 2026
 
 ## 1. Who is responsible
 
@@ -451,7 +452,8 @@ through WhyMail (section 5).
   Microsoft or Google, they can also be processed on servers outside the EU. We have no influence on that; your
   provider's privacy policy applies.
 - Reports that you send to the team are in our mailbox at Google (Gmail), with your sender address and everything you
-  send along. Google can also process them on servers outside the EU. Section 5 says when we delete them.
+  send along. Google can also process them on servers outside the EU. For the USA there is an adequacy decision of the
+  EU Commission (EU-US Data Privacy Framework); Google is certified under it. Section 5 says when we delete them.
 
 ## 9. Your rights
 
